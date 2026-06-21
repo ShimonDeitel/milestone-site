@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Milestone — Your age and milestones, exact</title>
+<meta name="description" content="Milestone shows your exact age, ticking down to the second, and builds a private timeline of the moments that matter. 100% on-device with your own iCloud.">
+<style>
+  :root {
+    --accent: #007AFF;
+    --ink: #000000;
+    --muted: #6b6b6b;
+    --line: #e6e6e6;
+    --bg: #ffffff;
+    --surface: #fafafa;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    color: var(--ink);
+    background: var(--bg);
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 24px; }
+  header {
+    border-bottom: 1px solid var(--line);
+  }
+  .nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 22px 0;
+  }
+  .brand {
+    font-weight: 700;
+    font-size: 18px;
+    letter-spacing: -0.02em;
+  }
+  .brand .dot { color: var(--accent); }
+  .nav a {
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 14px;
+  }
+  .nav a:hover { color: var(--ink); }
+
+  .hero { padding: 84px 0 72px; text-align: center; }
+  .hero h1 {
+    font-size: 52px;
+    line-height: 1.05;
+    letter-spacing: -0.03em;
+    font-weight: 700;
+  }
+  .hero .sub {
+    margin-top: 18px;
+    font-size: 21px;
+    color: var(--muted);
+    font-weight: 400;
+  }
+  .hero .value {
+    margin: 28px auto 0;
+    max-width: 600px;
+    font-size: 17px;
+    color: var(--ink);
+  }
+  .badge {
+    display: inline-block;
+    margin-bottom: 28px;
+    padding: 6px 14px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    font-size: 13px;
+    color: var(--muted);
+    letter-spacing: 0.01em;
+  }
+  .badge b { color: var(--accent); font-weight: 600; }
+
+  .features {
+    padding: 16px 0 72px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px;
+  }
+  .feature {
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 26px 24px;
+    background: var(--surface);
+  }
+  .feature h3 {
+    font-size: 18px;
+    letter-spacing: -0.01em;
+    margin-bottom: 8px;
+  }
+  .feature h3 .tick { color: var(--accent); }
+  .feature p { font-size: 15px; color: var(--muted); }
+
+  .pricing {
+    text-align: center;
+    padding: 8px 0 84px;
+  }
+  .pricing .card {
+    display: inline-block;
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    padding: 34px 44px;
+    background: var(--bg);
+  }
+  .pricing .price { font-size: 30px; font-weight: 700; letter-spacing: -0.02em; }
+  .pricing .price .accent { color: var(--accent); }
+  .pricing .note { margin-top: 8px; color: var(--muted); font-size: 15px; }
+
+  footer {
+    border-top: 1px solid var(--line);
+    padding: 36px 0 56px;
+    text-align: center;
+  }
+  footer .links a {
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 14px;
+    margin: 0 12px;
+  }
+  footer .links a:hover { color: var(--accent); }
+  footer .copy {
+    margin-top: 16px;
+    color: var(--muted);
+    font-size: 13px;
+  }
+
+  @media (max-width: 640px) {
+    .hero { padding: 56px 0 48px; }
+    .hero h1 { font-size: 38px; }
+    .hero .sub { font-size: 18px; }
+    .features { grid-template-columns: 1fr; gap: 16px; }
+    .nav a.navlink { display: none; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="nav">
+      <span class="brand">Milestone<span class="dot">.</span></span>
+      <nav>
+        <a class="navlink" href="privacy.html">Privacy</a>
+        <a class="navlink" href="terms.html">Terms</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <span class="badge">100% on-device &middot; syncs through <b>your own iCloud</b></span>
+      <h1>Your age and milestones, exact.</h1>
+      <p class="sub">The moments that matter, counted to the second.</p>
+      <p class="value">Milestone shows your exact age ticking in real time and builds a private timeline of the milestones in your life &mdash; with upcoming anniversaries, age comparisons, and future date projections.</p>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div class="features">
+      <div class="feature">
+        <h3><span class="tick">&#9679;</span> Your live age, ticking</h3>
+        <p>See your exact age &mdash; years, months, days, hours, minutes, and seconds &mdash; updating live, plus your total days lived and the countdown to your next birthday.</p>
+      </div>
+      <div class="feature">
+        <h3><span class="tick">&#9679;</span> A timeline of your milestones</h3>
+        <p>Capture the moments that matter &mdash; graduations, jobs, moves, and more &mdash; on a clean chronological timeline, each with its own category and SF Symbol.</p>
+      </div>
+      <div class="feature">
+        <h3><span class="tick">&#9679;</span> Upcoming anniversaries</h3>
+        <p>Milestone surfaces the anniversaries coming up next, so the dates you care about never slip by unnoticed.</p>
+      </div>
+      <div class="feature">
+        <h3><span class="tick">&#9679;</span> Compare ages &amp; project ahead</h3>
+        <p>Compare two people&rsquo;s ages to the exact day, and project future life dates &mdash; your 10,000th day, the day you turn 50, and beyond.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="pricing">
+    <div class="wrap">
+      <div class="card">
+        <div class="price">Free<span class="accent">,</span> with a $0.99 one-time Pro unlock</div>
+        <p class="note">No subscription, no ads, no tracking. Pay once to unlock unlimited milestones, compare, projections, and shareable life cards.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="links">
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Use</a>
+      <a href="mailto:s0533495227@gmail.com">Contact</a>
+    </div>
+    <p class="copy">&copy; 2026 Milestone. Made for iPhone. Your data stays yours.</p>
+  </div>
+</footer>
+</body>
+</html>
